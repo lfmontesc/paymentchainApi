@@ -41,7 +41,7 @@ import reactor.netty.http.client.HttpClient;
 @Service
 public class BussinesTransaction {
     //realizando una inyeccion de dependencia hacia ese bean que nos retorna un WebClient
-
+    //Vamos a implementar spring segurity
     @Autowired
     private WebClient.Builder webClientBuilder;
 
